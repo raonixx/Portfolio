@@ -1,0 +1,27 @@
+html {
+    scroll-behavior: smooth;
+    background-color: lightgray;
+}
+
+img {
+    display: block;
+    max-width: calc(100% - 100px);
+    /* 50px de cada lado */
+    margin: 0 auto;
+    /* centraliza */
+}
+
+body {
+  padding-top: 30px; /* ajuste conforme a altura do seu header */
+}
+
+h2 {
+    margin: 20px;
+}
+
+.flyer-img {
+  max-width: 50%;   /* ou 50%, ajuste conforme desejar */
+  height: auto;     /* mantém proporção */
+  display: block;
+  margin: 0 auto;   /* centraliza */
+}
